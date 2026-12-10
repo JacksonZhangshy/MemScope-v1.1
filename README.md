@@ -1,4 +1,6 @@
- 轻量透视镜 MemScope v1.1 使用说明
+ 轻量透视镜 MemScope v1.1(bug修复版）使用说明
+ 联系作者@Jackson EMAIL JacksonZhangshy@Gmail.com
+ 
  （内存谁吃了？ / 磁盘谁占了？ / 卸载残留扫描）
 ================================================
 
@@ -21,7 +23,7 @@
 双击 build.bat 后如果窗口一闪而过或显示乱码：在文件夹里按住 Shift
 点右键 →"在此处打开 Powershell 窗口"，输入 .\build.bat 回车。
 
-如果 MemScope.exe 没生成：把黑色窗口里以 CS 开头的错误行发回来即可。
+有bug可联系作者邮箱反馈修改 JacksonZhangshy@gmail.com
 
 ------------------------------------------------
 【功能一：内存监控】
@@ -118,3 +120,4 @@
   第一行 uiOk=True 表示界面各步都正常；接着是实测的工作集/私有内存数字。
 
 版本 v1.1
+bug反馈以及联系作者 JacksonZhangshy@gmail.com
